@@ -70,7 +70,7 @@ int main()
     {
         try
         {
-            cout << "Введіть a, b, крок h та n (через пробіл): \n";
+            cout << "Введіть початок a, кінець b, крок h та n (через пробіл): \n";
             cin >> a >> b >> step >> n;
             checkValidInput();
             checkValidParams(a, b, step, n);
