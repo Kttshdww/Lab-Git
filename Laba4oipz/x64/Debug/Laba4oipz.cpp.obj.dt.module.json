@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Laba4oipz\\x64\\Debug\\Laba4oipz.obj",
+            "outputs": [
+                "Laba4oipz\\x64\\Debug\\Laba4oipz.cpp.obj.dt.module.json",
+                "Laba4oipz\\x64\\Debug\\Laba4oipz.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

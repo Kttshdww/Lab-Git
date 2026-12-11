@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Projects\\Laba4oipz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0DF8D1A4-0FD0-4CC4-B8B3-21DCB4EC3F17}|Laba4oipz.vcxproj|D:\\Projects\\Laba4oipz\\Laba4oipz.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0DF8D1A4-0FD0-4CC4-B8B3-21DCB4EC3F17}|Laba4oipz.vcxproj|solutionrelative:Laba4oipz.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Laba4oipz.cpp",
+              "DocumentMoniker": "D:\\Projects\\Laba4oipz\\Laba4oipz.cpp",
+              "RelativeDocumentMoniker": "Laba4oipz.cpp",
+              "ToolTip": "D:\\Projects\\Laba4oipz\\Laba4oipz.cpp",
+              "RelativeToolTip": "Laba4oipz.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-04T00:23:03.494Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
